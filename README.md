@@ -15,5 +15,5 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 
-![Hendric's GitHub stats](https://github-stats-extended.vercel.app/api?username=hendricooi)](https://github.com/stats-organization/github-stats-extended)
-
+![Hendric's GitHub stats](https://github-stats-extended.vercel.app/api?username=hendricooi)]
+[(https://github-stats-extended.vercel.app/api/top-langs?username=hendricooi&layout=donut&langs_count=4&theme=light_github)]
